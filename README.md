@@ -21,7 +21,7 @@ Cyber Security Internship (Task 1).
 
 ## Installation
 ```bash
-git clone https://github.com/<your-username>/CodeAlpha_NetworkSniffer.git
+git clone https://github.com/meet07-07/CodeAlpha_NetworkSniffer.git
 cd CodeAlpha_NetworkSniffer
 python3 -m venv venv
 source venv/bin/activate
@@ -74,7 +74,13 @@ python3 generate_traffic.py
 [10:42:01] TCP   192.168.1.5 -> 93.184.216.34 | 40122 -> 80 flags=PA | len=140
         payload: GET / HTTP/1.1..Host: example.com..
 ```
-(Add your own CLI and GUI screenshots here.)
+## Screenshots
+
+### GUI dashboard - ICMP packet inspector
+![ICMP packet](Screenshot%202026-12-07%20162959.png)
+
+### GUI dashboard - DNS packet inspector
+![DNS packet](Screenshot%202026-12-07%20163033.png)
 
 ## How it works
 1. `sniff()` from scapy captures packets from the network interface.
